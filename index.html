@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -34,6 +34,7 @@
             colors: {
               clifford: "#da373d",
               "bike-primary": "#E76F51",
+              "bike-primary-bg": "rgba(231,111,81,0.1)",
             },
           },
         },
@@ -42,11 +43,11 @@
   </head>
   <body class="font-poppins">
     <!-- Header Section -->
-    <header>
+    <header class="md:container mx-auto">
       <!-- Navbar -->
       <nav>
         <div class="navbar bg-base-100 shadow-sm">
-          <div class="navbar-start">
+          <div class="flex-1">
             <div class="dropdown">
               <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
                 <svg
@@ -68,14 +69,15 @@
                 tabindex="-1"
                 class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
               >
-                <li><a>Item 1</a></li>
+                <li><a>Home</a></li>
                 <li>
-                  <a>Parent</a>
+                  <a>Shop</a>
                 </li>
-                <li><a>Item 3</a></li>
+                <li><a>News</a></li>
+                <li><a>Contact</a></li>
               </ul>
             </div>
-            <a class="btn btn-ghost text-xl">Biker Zone</a>
+            <a class="font-bold text-xl">Biker Zone</a>
           </div>
           <div class="navbar-center hidden lg:flex">
             <ul class="menu menu-horizontal px-1">
@@ -85,11 +87,132 @@
               <li><a>Contact</a></li>
             </ul>
           </div>
-          <div class="navbar-end">
+          <div>
             <a class="btn bg-bike-primary text-white">Login</a>
           </div>
         </div>
       </nav>
+
+      <!-- Slider/Carousel -->
+      <div class="carousel w-full lg:h-[550px] bg-bike-primary-bg">
+        <!-- Slider -1 -->
+        <div id="slide1" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row lg:p-24 p-17">
+            <!-- Text-content -->
+            <div class="space-y-7 flex-1">
+              <h1 class="text-6xl font-bold">Ride-on R15 V4 with Smile</h1>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint. Velit officia consequat duis enim velit mollit.
+              </p>
+              <a class="btn bg-bike-primary text-white">Purchase</a>
+            </div>
+            <!-- Image Content -->
+            <div class="flex-1">
+              <img
+                src="images/slider/bike1.png"
+                alt="Bike Slider-1"
+                class="w-[400px]"
+              />
+            </div>
+          </div>
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide4" class="btn btn-circle">❮</a>
+            <a href="#slide2" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+
+         <!-- Slider -2 -->
+        <div id="slide2" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row lg:p-24 p-17">
+            <!-- Text-content -->
+            <div class="space-y-7 flex-1">
+              <h1 class="text-6xl font-bold">Ride-on R15 V4 with Smile</h1>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint. Velit officia consequat duis enim velit mollit.
+              </p>
+              <a class="btn bg-bike-primary text-white">Purchase</a>
+            </div>
+            <!-- Image Content -->
+            <div class="flex-1">
+              <img
+                src="images/slider/bike2.png"
+                alt="Bike Slider-1"
+                class="w-[400px]"
+              />
+            </div>
+          </div>
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide1" class="btn btn-circle">❮</a>
+            <a href="#slide3" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+ 
+         <!-- Slider -3 -->
+        <div id="slide3" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row lg:p-24 p-17">
+            <!-- Text-content -->
+            <div class="space-y-7 flex-1">
+              <h1 class="text-6xl font-bold">Ride-on R15 V4 with Smile</h1>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint. Velit officia consequat duis enim velit mollit.
+              </p>
+              <a class="btn bg-bike-primary text-white">Purchase</a>
+            </div>
+            <!-- Image Content -->
+            <div class="flex-1">
+              <img
+                src="images/slider/bike3.png"
+                alt="Bike Slider-1"
+                class="w-[400px]"
+              />
+            </div>
+          </div>
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide2" class="btn btn-circle">❮</a>
+            <a href="#slide4" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+ 
+         <!-- Slider -4 -->
+        <div id="slide4" class="carousel-item relative w-full">
+          <div class="flex flex-col lg:flex-row lg:p-24 p-17">
+            <!-- Text-content -->
+            <div class="space-y-7 flex-1">
+              <h1 class="text-6xl font-bold">Ride-on R15 V4 with Smile</h1>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint. Velit officia consequat duis enim velit mollit.
+              </p>
+              <a class="btn bg-bike-primary text-white">Purchase</a>
+            </div>
+            <!-- Image Content -->
+            <div class="flex-1">
+              <img
+                src="images/slider/bike3.png"
+                alt="Bike Slider-1"
+                class="w-[400px]"
+              />
+            </div>
+          </div>
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide3" class="btn btn-circle">❮</a>
+            <a href="#slide1" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+ 
+ 
+      </div>
     </header>
     <!-- Main Section -->
     <main></main>
